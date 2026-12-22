@@ -23,7 +23,7 @@ async def generate_response_litellm(prompt: str, model_name: str, json_response:
     tokens_salida = 0
     texto = ""
     modo_agente = bool(tools_schemas and tool_functions)
-    max_iterations = 25
+    max_iterations = 35
 
     for iteration in range(1, max_iterations + 1):
         kwargs_llamada = {
